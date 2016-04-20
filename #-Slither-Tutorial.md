@@ -1,5 +1,3 @@
-# Slither Wiki
-
 ### **Install:**
 
 You have need to download Nodejs Download it [Here](http://nodejs.org).
