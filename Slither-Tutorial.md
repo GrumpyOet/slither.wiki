@@ -1,5 +1,3 @@
-Preview:
-
 # Slither Wiki
 
 ### **Install:**
